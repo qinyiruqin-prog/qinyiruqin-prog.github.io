@@ -1,0 +1,10 @@
+﻿Didi snowflake base artwork
+
+Source: Openclipart, “snow flake”, artwork ID 310691
+Original artist listed by Openclipart: Mahua_Sarkar
+Original source page: https://openclipart.org/detail/310691/snow-flake
+License: Creative Commons CC0 1.0 Universal / Public Domain Dedication
+License page: https://creativecommons.org/publicdomain/zero/1.0/
+Downloaded: 2026-07-30
+
+The application adds original face, scarf, arms, lighting and animation as separate HTML/CSS layers. The source SVG remains transparent and is used as the snowflake silhouette/mask.

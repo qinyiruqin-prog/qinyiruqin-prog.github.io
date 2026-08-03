@@ -1,0 +1,3 @@
+本主题使用的基础摄影图片来自 Pexels，并经过裁切、降饱和、统一调色和颗粒处理。
+Pexels License: https://www.pexels.com/license/
+摄影者与原图编号见 SOURCES.json。

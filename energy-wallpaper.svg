@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151a16"/><stop offset=".45" stop-color="#070908"/><stop offset="1" stop-color="#020303"/></linearGradient>
+    <radialGradient id="pulse" cx=".78" cy=".06" r=".44"><stop offset="0" stop-color="#92d63e" stop-opacity=".13"/><stop offset="1" stop-color="#92d63e" stop-opacity="0"/></radialGradient>
+    <pattern id="mesh" width="58" height="58" patternUnits="userSpaceOnUse"><path d="M58 0H0V58" fill="none" stroke="#e8eee5" stroke-opacity=".025"/><circle cx="2" cy="2" r="1" fill="#92d63e" fill-opacity=".065"/></pattern>
+  </defs>
+  <rect width="900" height="1600" fill="url(#base)"/>
+  <rect width="900" height="1600" fill="url(#pulse)"/>
+  <rect width="900" height="1600" fill="url(#mesh)"/>
+  <path d="M-120 1210 170 900l112 78 205-342 118 136 270-388 188 116v1120H-120Z" fill="#92d63e" opacity=".028"/>
+  <path d="M-70 1315 178 1046l100 66 208-330" fill="none" stroke="#b6c0b4" stroke-opacity=".08" stroke-width="2"/>
+  <path d="M690 -80 880 145 750 394 932 602" fill="none" stroke="#92d63e" stroke-opacity=".08" stroke-width="4"/>
+  <path d="M90 178 238 122 216 510 366 410 324 846" fill="none" stroke="#dfe8da" stroke-opacity=".035" stroke-width="1"/>
+</svg>

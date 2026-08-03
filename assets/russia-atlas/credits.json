@@ -1,0 +1,212 @@
+﻿[
+    {
+        "id":  "archive-film",
+        "query":  "Soviet archive photograph Russia",
+        "title":  "Gateliv - RÃ¸kende kvinne med bÃ¸ker under armen (1935)",
+        "creator":  "Trondheim byarkiv",
+        "license":  "by",
+        "source":  "https://www.flickr.com/photos/29160242@N08/10421778645",
+        "image":  "https://api.openverse.org/v1/images/d9441a22-d85c-4136-b649-82ea9a383bb7/thumb/",
+        "file":  "/assets/russia-atlas/archive-film.jpg"
+    },
+    {
+        "id":  "birch-autumn",
+        "query":  "birch trees autumn Russia landscape",
+        "title":  "DP2M9438 The Church of Archangel Michael in Podzhigorodovo (Ð¦ÐµÑÐºÐ¾Ð²Ñ ÐÐ¸Ñ\u0085Ð°Ð¸Ð»Ð¾-ÐÑÑ\u0085Ð°Ð½Ð³ÐµÐ»ÑÑÐºÐ°Ñ Ð² ÐÐ¾Ð´Ð¶Ð¸Ð³Ð¾ÑÐ¾Ð´Ð¾Ð²Ð¾). 1778-1783. West view through birch trees.",
+        "creator":  "carlfbagge",
+        "license":  "by",
+        "source":  "https://www.flickr.com/photos/12535240@N05/15355398034",
+        "image":  "https://api.openverse.org/v1/images/08e093dd-c7ce-4800-9922-2e1bca4a8f9d/thumb/",
+        "file":  "/assets/russia-atlas/birch-autumn.jpg"
+    },
+    {
+        "id":  "brutalist",
+        "query":  "Russian brutalist architecture",
+        "title":  "Ruins of all ages",
+        "creator":  "ftrc",
+        "license":  "by-sa",
+        "source":  "https://www.flickr.com/photos/81035303@N00/37878137234",
+        "image":  "https://api.openverse.org/v1/images/7b76fe62-88c3-4af6-ac12-656634a1652f/thumb/",
+        "file":  "/assets/russia-atlas/brutalist.jpg"
+    },
+    {
+        "id":  "constructivist",
+        "query":  "constructivism architecture Moscow",
+        "title":  "Forgotten",
+        "creator":  "max_trudo",
+        "license":  "by",
+        "source":  "https://www.flickr.com/photos/36932129@N07/3720246629",
+        "image":  "https://api.openverse.org/v1/images/15220120-ffc2-4791-bf84-793d99680b63/thumb/",
+        "file":  "/assets/russia-atlas/constructivist.jpg"
+    },
+    {
+        "id":  "dacha-summer",
+        "query":  "Russian dacha summer garden",
+        "title":  "ÐÐ° Ð´Ð°ÑÐµ / Dacha day off",
+        "creator":  "sovraskin",
+        "license":  "by",
+        "source":  "https://www.flickr.com/photos/58261233@N07/16088371707",
+        "image":  "https://api.openverse.org/v1/images/08962c17-cac1-409b-bec2-274f3366c86f/thumb/",
+        "file":  "/assets/russia-atlas/dacha-summer.jpg"
+    },
+    {
+        "id":  "industrial-snow",
+        "query":  "Russia industrial city snow",
+        "title":  "Snow. Rust. Minimalism",
+        "creator":  "Sergei_41",
+        "license":  "by",
+        "source":  "https://www.flickr.com/photos/155589534@N03/46367354694",
+        "image":  "https://api.openverse.org/v1/images/d2e0fc8c-0400-4e2a-a779-e050c9d0cbc1/thumb/",
+        "file":  "/assets/russia-atlas/industrial-snow.jpg"
+    },
+    {
+        "id":  "industrial-volga",
+        "query":  "Russia industrial city river",
+        "title":  "Murmageddon",
+        "creator":  "euno",
+        "license":  "by",
+        "source":  "https://www.flickr.com/photos/30742666@N06/4102870903",
+        "image":  "https://api.openverse.org/v1/images/33aea55f-469b-4520-be28-679a2a3e9149/thumb/",
+        "file":  "/assets/russia-atlas/industrial-volga.jpg"
+    },
+    {
+        "id":  "metro-blue",
+        "query":  "Saint Petersburg metro station interior",
+        "title":  "Ruskeala #13",
+        "creator":  "dr_tr",
+        "license":  "by",
+        "source":  "https://www.flickr.com/photos/30766403@N02/3891198622",
+        "image":  "https://api.openverse.org/v1/images/f97def95-07b8-4449-8b4f-7e00e1c47d08/thumb/",
+        "file":  "/assets/russia-atlas/metro-blue.jpg"
+    },
+    {
+        "id":  "metro-mosaic",
+        "query":  "Moscow underground station mosaic",
+        "title":  "Mosaic at Teatralnaya (Moscow Metro)",
+        "creator":  "Jorge Lascar",
+        "license":  "by",
+        "source":  "https://www.flickr.com/photos/8721758@N06/19344825634",
+        "image":  "https://api.openverse.org/v1/images/83dbe444-2cfa-4e72-b223-63ee3523e98b/thumb/",
+        "file":  "/assets/russia-atlas/metro-mosaic.jpg"
+    },
+    {
+        "id":  "metro-red",
+        "query":  "Moscow metro station red marble interior",
+        "title":  "Arbatskaya Metro Station",
+        "creator":  "George M. Groutas",
+        "license":  "by",
+        "source":  "https://www.flickr.com/photos/22083482@N03/8479035021",
+        "image":  "https://api.openverse.org/v1/images/abf991fd-bd49-4ae7-a278-90ca120932fc/thumb/",
+        "file":  "/assets/russia-atlas/metro-red.jpg"
+    },
+    {
+        "id":  "mosaic-city",
+        "query":  "Soviet mosaic building Russia",
+        "title":  "St Petersburg Russia",
+        "creator":  "GuyDeckerStudio",
+        "license":  "cc0",
+        "source":  "https://www.flickr.com/photos/45355478@N08/30280731562",
+        "image":  "https://api.openverse.org/v1/images/08e99408-e755-4191-955b-6b663d2cf7df/thumb/",
+        "file":  "/assets/russia-atlas/mosaic-city.jpg"
+    },
+    {
+        "id":  "old-stairwell",
+        "query":  "Russian apartment stairwell",
+        "title":  "Taganskaya",
+        "creator":  "Jorge Lascar",
+        "license":  "by",
+        "source":  "https://www.flickr.com/photos/8721758@N06/19777837759",
+        "image":  "https://api.openverse.org/v1/images/68f96285-7b32-4a72-b202-05f1970437e8/thumb/",
+        "file":  "/assets/russia-atlas/old-stairwell.jpg"
+    },
+    {
+        "id":  "petersburg-rain",
+        "query":  "Saint Petersburg courtyard rain",
+        "title":  "A courtyard of Fontanka Embankment, Saint Petersburg, Russia",
+        "creator":  "cat_collector",
+        "license":  "by",
+        "source":  "https://www.flickr.com/photos/75938119@N04/26741799643",
+        "image":  "https://api.openverse.org/v1/images/cd914812-d152-4291-a558-d3e59eeb4e62/thumb/",
+        "file":  "/assets/russia-atlas/petersburg-rain.jpg"
+    },
+    {
+        "id":  "polar-night",
+        "query":  "Murmansk polar night",
+        "title":  "Murmansk",
+        "creator":  "euno",
+        "license":  "by",
+        "source":  "https://www.flickr.com/photos/30742666@N06/4947678108",
+        "image":  "https://api.openverse.org/v1/images/b3c91676-f8a6-4cd4-8e44-94a1b1ae38c6/thumb/",
+        "file":  "/assets/russia-atlas/polar-night.jpg"
+    },
+    {
+        "id":  "red-square-rain",
+        "query":  "Red Square Moscow rain",
+        "title":  "Rainy Glimpse of Red Square",
+        "creator":  "Leon Hart",
+        "license":  "by",
+        "source":  "https://www.flickr.com/photos/52252253@N08/4809068810",
+        "image":  "https://api.openverse.org/v1/images/e74466d1-cdfd-4027-a864-4abe95d88f13/thumb/",
+        "file":  "/assets/russia-atlas/red-square-rain.jpg"
+    },
+    {
+        "id":  "siberian-train",
+        "query":  "Trans Siberian railway train interior",
+        "title":  "Golden Eagle Trans-Siberian Express",
+        "creator":  "Luxury Train Club",
+        "license":  "by-sa",
+        "source":  "https://www.flickr.com/photos/14589121@N00/486922870",
+        "image":  "https://api.openverse.org/v1/images/bebbc837-b4cd-4e41-85f7-81ff76af066c/thumb/",
+        "file":  "/assets/russia-atlas/siberian-train.jpg"
+    },
+    {
+        "id":  "soviet-kitchen",
+        "query":  "USSR apartment kitchen",
+        "title":  "Sophia",
+        "creator":  "mr_mihi",
+        "license":  "by",
+        "source":  "https://www.flickr.com/photos/83327943@N00/4965023610",
+        "image":  "https://api.openverse.org/v1/images/23d8ce05-e955-465d-b8ea-1825f215cf83/thumb/",
+        "file":  "/assets/russia-atlas/soviet-kitchen.jpg"
+    },
+    {
+        "id":  "spring-melt",
+        "query":  "Russia spring snow melt street",
+        "title":  "ÐÐµÑÐ½Ð° Ð½Ð° ÐÑ\u0085Ð¾ÑÐ½Ð¾Ð¹ ÑÐ»Ð¸ÑÐµ",
+        "creator":  "Tatters â¾",
+        "license":  "by-sa",
+        "source":  "https://www.flickr.com/photos/62938898@N00/6008579736",
+        "image":  "https://api.openverse.org/v1/images/63c84b53-a36d-425b-bf2a-9ad29f3611be/thumb/",
+        "file":  "/assets/russia-atlas/spring-melt.jpg"
+    },
+    {
+        "id":  "summer-village",
+        "query":  "Russian countryside summer wooden house",
+        "title":  "Woman house in Russia",
+        "creator":  "Artem Beliaikin",
+        "license":  "by",
+        "source":  "https://www.flickr.com/photos/157635012@N07/47955073153",
+        "image":  "https://api.openverse.org/v1/images/feba6cd0-ce90-4708-86ef-8d836a86928d/thumb/",
+        "file":  "/assets/russia-atlas/summer-village.jpg"
+    },
+    {
+        "id":  "village-winter",
+        "query":  "wooden village snow Russia",
+        "title":  "4Y1A4814 Teriberka, Kola Peninsula, Russia",
+        "creator":  "Ninara",
+        "license":  "by",
+        "source":  "https://www.flickr.com/photos/37583176@N00/21683291586",
+        "image":  "https://api.openverse.org/v1/images/8e814a4e-f056-4e2a-87d4-4dc5cd59b181/thumb/",
+        "file":  "/assets/russia-atlas/village-winter.jpg"
+    },
+    {
+        "id":  "white-nights",
+        "query":  "Saint Petersburg Neva white nights",
+        "title":  "White nights in Saint Petersburg, Russia",
+        "creator":  "Boris Tylevich",
+        "license":  "by",
+        "source":  "https://www.flickr.com/photos/96537151@N00/3240940075",
+        "image":  "https://api.openverse.org/v1/images/ed872faa-b66e-46d7-83fa-69b780a8ba0e/thumb/",
+        "file":  "/assets/russia-atlas/white-nights.jpg"
+    }
+]

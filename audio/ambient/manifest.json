@@ -1,0 +1,314 @@
+[
+  {
+    "index": 1,
+    "file": "01.mp3",
+    "name": "窗边细雨",
+    "ru": "ДОЖДЬ У ОКНА",
+    "artist": "cori",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "index": 2,
+    "file": "02.mp3",
+    "name": "壁炉细响",
+    "ru": "ТИХИЙ КАМИН",
+    "artist": "johnnie_holiday",
+    "license": "CC0 1.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Campfire_sound_ambience.ogg",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "index": 3,
+    "file": "03.mp3",
+    "name": "夜间餐厅",
+    "ru": "НОЧНОЕ КАФЕ",
+    "artist": "SmartsoundFX",
+    "license": "CC0 1.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Restaurant_ambience.ogg",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "index": 4,
+    "file": "04.mp3",
+    "name": "缓慢流水",
+    "ru": "ТИХАЯ ВОДА",
+    "artist": "SpliceSound",
+    "license": "CC0 1.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Water_flowing_pouring_trickling.ogg",
+    "sources": [
+      4
+    ]
+  },
+  {
+    "index": 5,
+    "file": "05.mp3",
+    "name": "春日森林",
+    "ru": "ЛЕС И ПТИЦЫ",
+    "artist": "Gravity Sound",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Forest_ambience_3_(Gravity_Sound).wav",
+    "sources": [
+      5
+    ]
+  },
+  {
+    "index": 6,
+    "file": "06.mp3",
+    "name": "林间雨滴",
+    "ru": "ДОЖДЬ И ПТИЦЫ",
+    "artist": "Robert EA Harvey",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bourne_woods_Birdsong_and_rain_2020-06-17_0742.mp3",
+    "sources": [
+      6
+    ]
+  },
+  {
+    "index": 7,
+    "file": "07.mp3",
+    "name": "海岸缓浪",
+    "ru": "ТИХИЕ ВОЛНЫ",
+    "artist": "Ganesh Mohan T",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sea_waves.wav",
+    "sources": [
+      7
+    ]
+  },
+  {
+    "index": 8,
+    "file": "08.mp3",
+    "name": "夏夜虫鸣",
+    "ru": "НОЧНЫЕ СВЕРЧКИ",
+    "artist": "Fortunamarco2003",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Night_original_format.wav",
+    "sources": [
+      8
+    ]
+  },
+  {
+    "index": 9,
+    "file": "09.mp3",
+    "name": "雨夜壁炉",
+    "ru": "ДОЖДЬ И КАМИН",
+    "artist": "cori + johnnie_holiday",
+    "license": "CC0 1.0 / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg ; https://commons.wikimedia.org/wiki/File:Campfire_sound_ambience.ogg",
+    "sources": [
+      1,
+      2
+    ]
+  },
+  {
+    "index": 10,
+    "file": "10.mp3",
+    "name": "雨夜咖啡馆",
+    "ru": "ДОЖДЛИВОЕ КАФЕ",
+    "artist": "SmartsoundFX + cori",
+    "license": "CC0 1.0 / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg ; https://commons.wikimedia.org/wiki/File:Restaurant_ambience.ogg",
+    "sources": [
+      1,
+      3
+    ]
+  },
+  {
+    "index": 11,
+    "file": "11.mp3",
+    "name": "森林细雨",
+    "ru": "ДОЖДЬ В ЛЕСУ",
+    "artist": "Gravity Sound + cori",
+    "license": "CC BY 4.0 / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg ; https://commons.wikimedia.org/wiki/File:Forest_ambience_3_(Gravity_Sound).wav",
+    "sources": [
+      1,
+      5
+    ]
+  },
+  {
+    "index": 12,
+    "file": "12.mp3",
+    "name": "雨落海岸",
+    "ru": "ДОЖДЬ У МОРЯ",
+    "artist": "Ganesh Mohan T + cori",
+    "license": "CC BY-SA 4.0 / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg ; https://commons.wikimedia.org/wiki/File:Sea_waves.wav",
+    "sources": [
+      1,
+      7
+    ]
+  },
+  {
+    "index": 13,
+    "file": "13.mp3",
+    "name": "溪流森林",
+    "ru": "РУЧЕЙ В ЛЕСУ",
+    "artist": "Gravity Sound + SpliceSound",
+    "license": "CC BY 4.0 / CC0 1.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Water_flowing_pouring_trickling.ogg ; https://commons.wikimedia.org/wiki/File:Forest_ambience_3_(Gravity_Sound).wav",
+    "sources": [
+      4,
+      5
+    ]
+  },
+  {
+    "index": 14,
+    "file": "14.mp3",
+    "name": "虫鸣夜雨",
+    "ru": "НОЧНОЙ ДОЖДЬ",
+    "artist": "Fortunamarco2003 + Robert EA Harvey",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bourne_woods_Birdsong_and_rain_2020-06-17_0742.mp3 ; https://commons.wikimedia.org/wiki/File:Night_original_format.wav",
+    "sources": [
+      6,
+      8
+    ]
+  },
+  {
+    "index": 15,
+    "file": "15.mp3",
+    "name": "海风鸟鸣",
+    "ru": "ПТИЦЫ У МОРЯ",
+    "artist": "Ganesh Mohan T + Robert EA Harvey",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bourne_woods_Birdsong_and_rain_2020-06-17_0742.mp3 ; https://commons.wikimedia.org/wiki/File:Sea_waves.wav",
+    "sources": [
+      6,
+      7
+    ]
+  },
+  {
+    "index": 16,
+    "file": "16.mp3",
+    "name": "炉火窗雨",
+    "ru": "ОКНО И ОГОНЬ",
+    "artist": "cori + johnnie_holiday",
+    "license": "CC0 1.0 / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg ; https://commons.wikimedia.org/wiki/File:Campfire_sound_ambience.ogg",
+    "sources": [
+      1,
+      2
+    ]
+  },
+  {
+    "index": 17,
+    "file": "17.mp3",
+    "name": "餐厅窗雨",
+    "ru": "КАФЕ У ОКНА",
+    "artist": "SmartsoundFX + cori",
+    "license": "CC0 1.0 / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg ; https://commons.wikimedia.org/wiki/File:Restaurant_ambience.ogg",
+    "sources": [
+      1,
+      3
+    ]
+  },
+  {
+    "index": 18,
+    "file": "18.mp3",
+    "name": "水边鸟鸣",
+    "ru": "ПТИЦЫ У ВОДЫ",
+    "artist": "Robert EA Harvey + SpliceSound",
+    "license": "CC BY-SA 4.0 / CC0 1.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Water_flowing_pouring_trickling.ogg ; https://commons.wikimedia.org/wiki/File:Bourne_woods_Birdsong_and_rain_2020-06-17_0742.mp3",
+    "sources": [
+      4,
+      6
+    ]
+  },
+  {
+    "index": 19,
+    "file": "19.mp3",
+    "name": "深夜细雨",
+    "ru": "ТИХИЙ НОЧНОЙ ДОЖДЬ",
+    "artist": "cori",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "index": 20,
+    "file": "20.mp3",
+    "name": "远岸海浪",
+    "ru": "ДАЛЬНИЕ ВОЛНЫ",
+    "artist": "Ganesh Mohan T",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sea_waves.wav",
+    "sources": [
+      7
+    ]
+  },
+  {
+    "index": 21,
+    "file": "21.mp3",
+    "name": "远处壁炉",
+    "ru": "ДАЛЬНИЙ КАМИН",
+    "artist": "johnnie_holiday",
+    "license": "CC0 1.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Campfire_sound_ambience.ogg",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "index": 22,
+    "file": "22.mp3",
+    "name": "雪林微风",
+    "ru": "ЗИМНИЙ ЛЕС",
+    "artist": "Gravity Sound",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Forest_ambience_3_(Gravity_Sound).wav",
+    "sources": [
+      5
+    ]
+  },
+  {
+    "index": 23,
+    "file": "23.mp3",
+    "name": "夜间流水",
+    "ru": "НОЧНОЙ РУЧЕЙ",
+    "artist": "SpliceSound",
+    "license": "CC0 1.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Water_flowing_pouring_trickling.ogg",
+    "sources": [
+      4
+    ]
+  },
+  {
+    "index": 24,
+    "file": "24.mp3",
+    "name": "森林夜雨",
+    "ru": "ЛЕСНОЙ НОЧНОЙ ДОЖДЬ",
+    "artist": "Gravity Sound + Robert EA Harvey",
+    "license": "CC BY 4.0 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Forest_ambience_3_(Gravity_Sound).wav ; https://commons.wikimedia.org/wiki/File:Bourne_woods_Birdsong_and_rain_2020-06-17_0742.mp3",
+    "sources": [
+      5,
+      6
+    ]
+  },
+  {
+    "index": 25,
+    "file": "25.mp3",
+    "name": "安静房间",
+    "ru": "ТИХАЯ КОМНАТА",
+    "artist": "SmartsoundFX + cori",
+    "license": "CC0 1.0 / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg ; https://commons.wikimedia.org/wiki/File:Restaurant_ambience.ogg",
+    "sources": [
+      1,
+      3
+    ]
+  }
+]

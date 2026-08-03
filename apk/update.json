@@ -1,0 +1,16 @@
+{
+  "version": "11.16.0",
+  "versionLabel": "11.16.0.20260803",
+  "versionCode": 11160001,
+  "apkUrl": "https://github.com/qinyiruqin-prog/qinyiruqin-prog.github.io/releases/latest/download/mozhuaji.apk",
+  "notes": [
+    "新增可离线启动的安卓 APK 版本。",
+    "新增应用内检查更新与覆盖安装入口。",
+    "安卓返回键、网页缓存和在线接口已针对 APK 环境适配。"
+  ],
+  "required": false,
+  "publishedAt": "2026-08-03T00:00:00+08:00",
+  "minimumAndroid": 7,
+  "fileSize": 121554706,
+  "sha256": "6DD0F7F003526C59AA4C99D2C67884A5504584E15C65B6C175612D6B604C06DD"
+}

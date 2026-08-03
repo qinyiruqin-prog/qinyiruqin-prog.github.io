@@ -1,0 +1,47 @@
+﻿Russian winter photographic assets
+==================================
+
+1) Launch photograph and derivatives
+Files:
+- russian-winter-panel-house.jpg
+- winter-themes/panel-house.webp
+- winter-themes/panel-courtyard.webp
+- winter-themes/frosted-block.webp
+
+Original: "Severomorsk (4344766962).jpg"
+Photographer: Сергей Шинкарюк
+Source: Wikimedia Commons
+License: Creative Commons Attribution 2.0 (CC BY 2.0)
+Source page: https://commons.wikimedia.org/wiki/File:Severomorsk_(4344766962).jpg
+License text: https://creativecommons.org/licenses/by/2.0/
+
+2) Pavlovsky Posad winter evening photograph and derivatives
+Files:
+- winter-themes/pavlovsky-posad-evening-source.jpg
+- winter-themes/white-yard.webp
+- winter-themes/snow-road.webp
+
+Original: "Pavlovsky Posad 2023-12 1702743355.jpg"
+Photographer: Valentin Vlasov
+Source: Wikimedia Commons
+License: Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)
+Source page: https://commons.wikimedia.org/wiki/File:Pavlovsky_Posad_2023-12_1702743355.jpg
+License text: https://creativecommons.org/licenses/by-sa/4.0/
+
+3) Pavlovsky Posad blue-hour photograph and derivatives
+Files:
+- winter-themes/pavlovsky-posad-blue-source.jpg
+- winter-themes/blue-hour.webp
+- winter-themes/night-snow.webp
+- winter-themes/quiet-courtyard.webp
+
+Original: "Pavlovsky Posad 2023-12 1702743670.jpg"
+Photographer: Valentin Vlasov
+Source: Wikimedia Commons
+License: Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)
+Source page: https://commons.wikimedia.org/wiki/File:Pavlovsky_Posad_2023-12_1702743670.jpg
+License text: https://creativecommons.org/licenses/by-sa/4.0/
+
+Edits
+-----
+The photographs are cropped for a vertical mobile composition and color-graded toward a pale, low-saturation Russian-winter palette. The CC BY-SA derivatives remain available under CC BY-SA 4.0.

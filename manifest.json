@@ -1,0 +1,38 @@
+{
+    "name":  "СТАНЦИЯ ДИДИ · 迪迪小站",
+    "short_name":  "СТАНЦИЯ ДИДИ",
+    "description":  "俄式冬季美学、圆润小雪球桌宠与完整 AI 角色生活功能的私人移动伙伴",
+    "start_url":  "/",
+    "scope":  "/",
+    "display":  "standalone",
+    "orientation":  "portrait",
+    "background_color":  "#dce8ec",
+    "theme_color":  "#7895a3",
+    "categories":  [
+                       "entertainment",
+                       "social"
+                   ],
+    "prefer_related_applications":  false,
+    "icons":  [
+                  {
+                      "src":  "/icon.svg",
+                      "sizes":  "any",
+                      "type":  "image/svg+xml",
+                      "purpose":  "any"
+                  }
+              ],
+    "shortcuts":  [
+                      {
+                          "name":  "Открыть чат",
+                          "short_name":  "ЧАТ",
+                          "description":  "Открыть чат с персонажем",
+                          "url":  "/?action=chat",
+                          "icons":  [
+                                        {
+                                            "src":  "/icon.svg",
+                                            "sizes":  "96x96"
+                                        }
+                                    ]
+                      }
+                  ]
+}

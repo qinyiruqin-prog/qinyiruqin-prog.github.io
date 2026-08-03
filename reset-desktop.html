@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>重置桌面布局 - 迪迪</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      max-width: 600px;
+      margin: 50px auto;
+      padding: 20px;
+      background: #f5f5f5;
+    }
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #333;
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+    p {
+      color: #666;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+    button {
+      background: #5865f2;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      width: 100%;
+      margin-bottom: 10px;
+    }
+    button:hover {
+      background: #4752c4;
+    }
+    button.danger {
+      background: #ed4245;
+    }
+    button.danger:hover {
+      background: #c03537;
+    }
+    .success {
+      background: #3ba55d;
+      color: white;
+      padding: 12px;
+      border-radius: 8px;
+      margin-top: 20px;
+      display: none;
+    }
+    .info {
+      background: #fef3c7;
+      border: 1px solid #f59e0b;
+      padding: 12px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      color: #92400e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🐾 重置桌面布局</h1>
+
+    <div class="info">
+      <strong>⚠️ 注意：</strong>此操作只会重置桌面布局（应用图标位置），不会删除你的角色、聊天记录等数据。
+    </div>
+
+    <p>如果你看不到新添加的应用（比如迪迪🐾），可能是因为你的桌面布局还是旧版本的。点击下面的按钮重置桌面布局到最新版本。</p>
+
+    <button onclick="resetDesktop()">🔄 只重置桌面布局（推荐）</button>
+    <button class="danger" onclick="resetAll()">⚠️ 完全重置所有数据（慎用！）</button>
+
+    <div class="success" id="success">
+      ✅ 重置成功！正在跳转回主页...
+    </div>
+  </div>
+
+  <script>
+    function resetDesktop() {
+      try {
+        const data = localStorage.getItem('yangyangji:v1');
+        if (data) {
+          const parsed = JSON.parse(data);
+          // 只删除桌面布局，保留其他所有数据
+          if (parsed.settings) {
+            delete parsed.settings.desktop;
+            localStorage.setItem('yangyangji:v1', JSON.stringify(parsed));
+          }
+        }
+        document.getElementById('success').style.display = 'block';
+        setTimeout(() => {
+          window.location.href = '/';
+        }, 2000);
+      } catch (e) {
+        alert('重置失败：' + e.message);
+      }
+    }
+
+    function resetAll() {
+      if (!confirm('确定要删除所有数据吗？这将清除你的角色、聊天记录、相册等所有内容！\n\n建议只使用"只重置桌面布局"功能。')) {
+        return;
+      }
+      if (!confirm('再次确认：真的要删除所有数据吗？此操作无法撤销！')) {
+        return;
+      }
+      localStorage.removeItem('yangyangji:v1');
+      document.getElementById('success').style.display = 'block';
+      setTimeout(() => {
+        window.location.href = '/';
+      }, 2000);
+    }
+  </script>
+</body>
+</html>

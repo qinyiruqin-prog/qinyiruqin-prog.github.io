@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <title>迪迪兼容检查</title>
+    <style>
+      html,body{margin:0;min-height:100%;background:#fff8f3;color:#2e2521;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+      main{box-sizing:border-box;max-width:540px;margin:0 auto;padding:calc(32px + env(safe-area-inset-top)) 22px calc(32px + env(safe-area-inset-bottom))}
+      .card{background:#fff;border:1px solid #f1ded2;border-radius:22px;padding:22px;box-shadow:0 12px 34px rgba(125,73,39,.09)}
+      h1{font-size:24px;margin:0 0 10px}p{font-size:15px;line-height:1.65;margin:8px 0}.ok{color:#19733b}.warn{color:#b84925}
+      a{display:block;margin-top:18px;padding:13px 16px;border-radius:14px;background:#e98345;color:#fff;text-align:center;text-decoration:none;font-weight:600}
+      small{display:block;margin-top:16px;line-height:1.55;color:#75665e;word-break:break-all}
+    </style>
+  </head>
+  <body>
+    <main><section class="card">
+      <h1>迪迪兼容检查</h1>
+      <p id="result">正在检查这台手机……</p>
+      <p>如果这里能正常显示，说明手机可以连上迪迪，问题来自主页程序或旧缓存，不是加速器完全失效。</p>
+      <a href="/?updated=5.2.0.20260731">重新打开迪迪主页</a>
+      <small id="detail"></small>
+    </section></main>
+    <script>
+      (function () {
+        var result = document.getElementById('result');
+        var detail = document.getElementById('detail');
+        var supported = typeof Promise !== 'undefined' && typeof fetch !== 'undefined' && typeof WebAssembly !== 'undefined';
+        result.className = supported ? 'ok' : 'warn';
+        result.innerHTML = supported ? '网络连接正常，手机具备基础运行能力。' : '网络已连接，但这个系统版本比较旧，需要使用兼容程序。';
+        detail.innerHTML = '检查时间：' + new Date().toLocaleString() + '<br>设备信息：' + navigator.userAgent;
+      }());
+    </script>
+  </body>
+</html>
