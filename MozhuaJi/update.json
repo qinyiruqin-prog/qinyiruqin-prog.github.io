@@ -1,20 +1,21 @@
 {
   "version": "11.20.2",
-  "versionLabel": "11.20.2.20260807.1",
-  "versionCode": 11200203,
+  "versionLabel": "11.20.2.20260807.2",
+  "versionCode": 11200201,
   "apkUrl": "https://github.com/qinyiruqin-prog/qinyiruqin-prog.github.io/releases/latest/download/mozhuaji.apk",
   "notes": [
+    "本弹窗只用于说明本次更新内容，点击“我知道了，继续使用”即可进入，不会阻塞网页版。",
     "修复“我的 → API 配置”中长按超长密钥时页面横向移出屏幕的问题。",
-    "API 密钥输入框改为稳定的 Grid 布局，页面只允许上下滚动，不再允许横向位移。",
-    "修复包已同步到网页版、APK 安装包和 APK 网页功能 OTA 更新。",
-    "APK 可在不重新安装的情况下接收本次网页功能更新；更新失败时会保留原稳定版本。"
+    "支持 OTA 的 APK 会自动同步网页功能，不需要为这次修复重复下载或安装 APK。",
+    "取消本次 APK 强制下载；只有未来确实包含原生能力升级时，才会提示安装新的 APK。",
+    "已包含 WEB-002、WEB-003、WEB-004、WEB-010 的 CSS、主题颜色、输入框和英文乱码修复。"
   ],
-  "required": true,
-  "forceUpdate": true,
-  "mandatory": true,
-  "webVersion": "11.20.2.20260807.1",
-  "releaseNoticeId": "11.20.2-20260807-r5",
-  "publishedAt": "2026-08-07T16:10:25+08:00",
+  "required": false,
+  "forceUpdate": false,
+  "mandatory": false,
+  "webVersion": "11.20.2.20260807.2",
+  "releaseNoticeId": "11.20.2-20260807-r6",
+  "publishedAt": "2026-08-07T09:06:30.660Z",
   "minimumAndroid": 7,
   "fileSize": 123934672,
   "sha256": "865F87263065E5DFEBD13BF410CB996F740DF8A01D16D75B7829AD86032EB936"

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "channel": "stable",
   "webBundle": {
-    "version": "11.20.2.20260807.1",
-    "url": "https://mozhuaji.vercel.app/ota/11.20.2.20260807.1.zip",
-    "sha256": "0742a52a920d66fc24a33a745f71cb15e53c4a87942cba5aa77d4b9edde387f2",
+    "version": "11.20.2.20260807.2",
+    "url": "https://mozhuaji.vercel.app/ota/11.20.2.20260807.2.zip",
+    "sha256": "dd286bd77bccd43485efb82af9322499c272be9cb79d3720351006070d71bf3c",
     "minimumNativeVersionCode": 11200201,
-    "publishedAt": "2026-08-07T08:10:07.708Z",
+    "publishedAt": "2026-08-07T09:17:30.943Z",
     "notes": [
       "Web features, interface, chat, games, and reading updates can be synced without reinstalling the APK.",
       "If the download or startup check fails, the app keeps using the previous stable bundle."
