@@ -1,16 +1,21 @@
 {
-    "version":  "11.17.0",
-    "versionLabel":  "11.17.0.20260803",
-    "versionCode":  11170001,
-    "apkUrl":  "https://github.com/qinyiruqin-prog/qinyiruqin-prog.github.io/releases/latest/download/mozhuaji.apk",
-    "notes":  [
-                  "修复网页和 APK 登录不可用问题，统一连接迪迪小站正式账号接口。",
-                  "管理员账号支持任意数量设备同时登录，不再要求换机验证。",
-                  "网页安装图标与安卓桌面图标改为白底深色三叶草。"
-              ],
-    "required":  false,
-    "publishedAt":  "2026-08-03T12:45:16+08:00",
-    "minimumAndroid":  7,
-    "fileSize":  121591316,
-    "sha256":  "D34390881A7FC93B252BA55E7BA22B8DB0274821BB6309CBF0DD9413F3BE2ED2"
+  "version": "11.20.2",
+  "versionLabel": "11.20.2.20260807.1",
+  "versionCode": 11200203,
+  "apkUrl": "https://github.com/qinyiruqin-prog/qinyiruqin-prog.github.io/releases/latest/download/mozhuaji.apk",
+  "notes": [
+    "修复“我的 → API 配置”中长按超长密钥时页面横向移出屏幕的问题。",
+    "API 密钥输入框改为稳定的 Grid 布局，页面只允许上下滚动，不再允许横向位移。",
+    "修复包已同步到网页版、APK 安装包和 APK 网页功能 OTA 更新。",
+    "APK 可在不重新安装的情况下接收本次网页功能更新；更新失败时会保留原稳定版本。"
+  ],
+  "required": true,
+  "forceUpdate": true,
+  "mandatory": true,
+  "webVersion": "11.20.2.20260807.1",
+  "releaseNoticeId": "11.20.2-20260807-r5",
+  "publishedAt": "2026-08-07T16:10:25+08:00",
+  "minimumAndroid": 7,
+  "fileSize": 123934672,
+  "sha256": "865F87263065E5DFEBD13BF410CB996F740DF8A01D16D75B7829AD86032EB936"
 }
