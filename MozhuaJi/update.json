@@ -1,23 +1,20 @@
 {
-    "version":  "11.20.3",
-    "versionLabel":  "11.20.3.20260807.1",
-    "versionCode":  11200301,
-    "apkUrl":  "https://github.com/qinyiruqin-prog/qinyiruqin-prog.github.io/releases/latest/download/mozhuaji.apk",
-    "notes":  [
-                  "本次更新为说明性公告，确认后即可继续使用，不会强制重复下载 APK。",
-                  "恢复 API 配置页的横向操作布局：恢复默认、音色库、拉取模型等按钮回到输入框外部。",
-                  "修复 Mossland API Key 与模型/音色权限错误的提示分类。",
-                  "新增图片生成的正向提示词与反向提示词输入框。",
-                  "网页与 APK 的桌面美化插件统一为圆角长方形。",
-                  "保留 WEB-002、WEB-003、WEB-004、WEB-010 的 CSS、语义颜色、输入框与英文乱码修复。"
-              ],
-    "required":  false,
-    "forceUpdate":  false,
-    "mandatory":  false,
-    "webVersion":  "11.20.3.20260810.1",
-    "releaseNoticeId":  "11.20.3-20260810-r1",
-    "publishedAt":  "2026-08-10T05:13:50.988Z",
-    "minimumAndroid":  7,
-    "fileSize":  221526519,
-    "sha256":  "BD801295DA0FE4C22B7E4132A72CA1CEBF0F258E6F7679880638A79EED8D90C1"
+  "version": "11.20.3",
+  "versionLabel": "11.20.3.20261213.1",
+  "versionCode": 11200306,
+  "apkUrl": "https://github.com/qinyiruqin-prog/qinyiruqin-prog.github.io/releases/download/v11.20.3.20261213.1/mozhuaji.apk",
+  "notes": [
+    "修复云端账号配置：将阿迪喵 Supabase 公共客户端配置打入 APK，并接入已部署的账号服务。",
+    "保留原 Android 包名与签名，支持覆盖安装并保留已有本地数据。",
+    "真实账号登录需在 Android 设备上使用有效账号完成最终验收。"
+  ],
+  "required": false,
+  "forceUpdate": false,
+  "mandatory": false,
+  "webVersion": "11.20.3.20261212.1",
+  "releaseNoticeId": "11.20.3-20261206-drawing-studio-r1",
+  "publishedAt": "2026-12-13T18:30:23.978Z",
+  "minimumAndroid": 7,
+  "fileSize": 154451440,
+  "sha256": "3258fc9345f8459ca06220b63b4f96b336bf8d7d43deaf356411f4814d298515"
 }
